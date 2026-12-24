@@ -1,0 +1,35 @@
+com.util.sqlMap에 들어가는 내용
+
+<!DOCTYPE sqlMap      
+    PUBLIC "-//ibatis.apache.org//DTD SQL Map 2.0//EN"      
+    "http://ibatis.apache.org/dtd/sql-map-2.dtd">
+
+<!DOCTYPE sqlMapConfig      
+PUBLIC "-//ibatis.apache.org//DTD SQL Map Config 2.0//EN"      
+"http://ibatis.apache.org/dtd/sql-map-config-2.dtd">
+<?xml version="1.0" encoding="UTF-8"?>
+
+--------------------------------------------------------
+<!DOCTYPE sqlMapConfig 
+SYSTEM "http://ibatis.apache.org/dtd/sql-map-config-2.dtd" 
+PUBLIC "-//ibatis.apache.org//DTD SQL Map Config 2.0//EN">
+
+-<sqlMapConfig>
+<settings useStatementNamespaces="true" cacheModelsEnabled="false"/>
+-<transactionManager commitRequired="false" type="JDBC">
+
+
+-<dataSource type="SIMPLE">
+
+<property value="oracle.jdbc.driver.OracleDriver" name="JDBC.Driver"/>
+<property value="jdbc:oracle:thin:@localhost:1521:xe" name="JDBC.ConnectionURL"/>
+<property value="CHANGE_ME" name="JDBC.Username"/>
+<property value="CHANGE_ME" name="JDBC.Password"/>
+
+</dataSource>
+
+</transactionManager>
+
+<sqlMap resource="com/util/sqlMap/temp_sqlMap.xml"/>
+
+</sqlMapConfig>

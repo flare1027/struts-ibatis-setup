@@ -1,0 +1,7 @@
+# third-party libraries (see README)
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
